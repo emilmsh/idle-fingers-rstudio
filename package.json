@@ -1,0 +1,48 @@
+{
+  "name": "idle-fingers-rstudio",
+  "displayName": "Idle Fingers (RStudio)",
+  "description": "RStudio's Idle Fingers theme for Positron and VS Code, tuned for R.",
+  "version": "1.0.0",
+  "publisher": "emilmsh",
+  "license": "MIT",
+  "author": {
+    "name": "Emil Mathias Strøm Halseth"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/emilmsh/idle-fingers-rstudio"
+  },
+  "bugs": {
+    "url": "https://github.com/emilmsh/idle-fingers-rstudio/issues"
+  },
+  "homepage": "https://github.com/emilmsh/idle-fingers-rstudio#readme",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#323232",
+    "theme": "dark"
+  },
+  "keywords": [
+    "theme",
+    "dark theme",
+    "idle fingers",
+    "idlefingers",
+    "rstudio",
+    "positron",
+    "r"
+  ],
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Idle Fingers (RStudio)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/idle-fingers-rstudio-color-theme.json"
+      }
+    ]
+  }
+}

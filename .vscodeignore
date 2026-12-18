@@ -1,0 +1,4 @@
+lag_vsix.py
+publiser.ps1
+*.vsix
+.gitignore
